@@ -123,9 +123,6 @@ local order = {
         "history",
         "open_last_document",
         "----------------------------",
-        "favorites",
-        "collections",
-        "----------------------------",
         "mass_storage_actions", -- if Device:canToggleMassStorage()
         "----------------------------",
         "ota_update", -- if Device:hasOTAUpdates()

@@ -224,6 +224,10 @@ function ReaderKeySelection:onPhysicalKeyboardDisconnected()
 end
 
 function ReaderKeySelection:addToMainMenu(menu_items)
+    return
+end
+
+function ReaderKeySelection:_addToMainMenu_unused(menu_items)
     if not Device:useDPadAsActionKeys() and not Device:isTouchDevice() then
         menu_items.start_content_selection = {
             text = _("Start text selection"),

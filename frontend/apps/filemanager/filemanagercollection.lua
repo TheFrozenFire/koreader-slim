@@ -36,6 +36,10 @@ function FileManagerCollection:init()
 end
 
 function FileManagerCollection:addToMainMenu(menu_items)
+    return
+end
+
+function FileManagerCollection:_addToMainMenu_unused(menu_items)
     menu_items.favorites = {
         text = self.default_collection_title,
         callback = function()

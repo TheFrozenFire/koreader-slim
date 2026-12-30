@@ -44,6 +44,10 @@ function ReaderBookmark:onGesture() end
 -- end
 
 function ReaderBookmark:addToMainMenu(menu_items)
+    return
+end
+
+function ReaderBookmark:_addToMainMenu_unused(menu_items)
     local function genToggleMenuItem(text, setting, separator)
         return {
             text = text,

@@ -268,7 +268,6 @@ function FileManager:setupLayout()
                 table.insert(buttons, {}) -- separator
                 table.insert(buttons, {
                     filemanagerutil.genResetSettingsButton(doc_settings_or_file, close_dialog_refresh_callback),
-                    file_manager.collections:genAddToCollectionButton(file, close_dialog_callback, refresh_callback),
                 })
             end
             if Device:canExecuteScript(file) then
@@ -281,15 +280,6 @@ function FileManager:setupLayout()
                     FileManagerConverter:genConvertButton(file, close_dialog_callback, refresh_callback)
                 })
             end
-            if been_opened then
-                local annotations = doc_settings_or_file:readSetting("annotations")
-                if annotations and #annotations > 0 then
-                    table.insert(buttons, {
-                        file_manager.collections:genExportHighlightsButton({ [file] = true }, close_dialog_callback),
-                        file_manager.collections:genBookmarkBrowserButton({ [file] = true }, close_dialog_callback),
-                    })
-                end
-            end
             table.insert(buttons, {
                 {
                     text = _("Open with…"),
@@ -298,14 +288,7 @@ function FileManager:setupLayout()
                         file_manager:showOpenWithDialog(file)
                     end,
                 },
-                filemanagerutil.genBookInformationButton(doc_settings_or_file, book_props, close_dialog_callback),
             })
-            if has_provider then
-                table.insert(buttons, {
-                    filemanagerutil.genBookCoverButton(file, book_props, close_dialog_callback),
-                    filemanagerutil.genBookDescriptionButton(file, book_props, close_dialog_callback),
-                })
-            end
         else -- folder
             local folder = ffiUtil.realpath(file)
             table.insert(buttons, {
@@ -582,12 +565,6 @@ function FileManager:getPlusDialogButtons()
             {
                 filemanagerutil.genMultipleResetSettingsButton(self.selected_files,
                     close_dialog_toggle_select_mode_callback, not actions_enabled),
-                self.collections:genAddToCollectionButton(self.selected_files,
-                    close_dialog_callback, toggle_select_mode_callback, not actions_enabled),
-            },
-            {
-                self.collections:genExportHighlightsButton(self.selected_files, close_dialog_callback, not actions_enabled),
-                self.collections:genBookmarkBrowserButton(self.selected_files, close_dialog_callback, not actions_enabled),
             },
             {}, -- separator
             {

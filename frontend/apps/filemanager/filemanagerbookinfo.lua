@@ -60,12 +60,6 @@ function BookInfo:init()
 end
 
 function BookInfo:addToMainMenu(menu_items)
-    menu_items.book_info = {
-        text = self.title,
-        callback = function()
-            self:onShowBookInfo()
-        end,
-    }
 end
 
 -- Shows book information.

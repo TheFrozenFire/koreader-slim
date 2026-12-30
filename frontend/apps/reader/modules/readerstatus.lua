@@ -16,12 +16,6 @@ function ReaderStatus:init()
 end
 
 function ReaderStatus:addToMainMenu(menu_items)
-    menu_items.book_status = {
-        text = _("Book status"),
-        callback = function()
-            self:onShowBookStatus()
-        end,
-    }
 end
 
 function ReaderStatus:onShowBookStatus(close_callback)
@@ -68,13 +62,6 @@ function ReaderStatus:onEndOfBook()
                     callback = function()
                         UIManager:close(button_dialog)
                         self:markBook()
-                    end,
-                },
-                {
-                    text = _("Book status"),
-                    callback = function()
-                        UIManager:close(button_dialog)
-                        self:onShowBookStatus()
                     end,
                 },
 

@@ -230,7 +230,6 @@ function FileManagerHistory:onMenuHold(item)
     end
     table.insert(buttons, {
         filemanagerutil.genResetSettingsButton(doc_settings_or_file, close_dialog_update_callback, is_currently_opened),
-        self._manager.ui.collections:genAddToCollectionButton(file, close_dialog_callback, update_callback, item.dim),
     })
     table.insert(buttons, {
         {
@@ -256,22 +255,8 @@ function FileManagerHistory:onMenuHold(item)
             end,
         },
     })
-    if been_opened then
-        local annotations = doc_settings_or_file:readSetting("annotations")
-        if annotations and #annotations > 0 then
-            table.insert(buttons, {
-                self._manager.ui.collections:genExportHighlightsButton({ [file] = true }, close_dialog_callback),
-                self._manager.ui.collections:genBookmarkBrowserButton({ [file] = true }, close_dialog_callback),
-            })
-        end
-    end
     table.insert(buttons, {
         filemanagerutil.genShowFolderButton(file, close_dialog_menu_callback, item.dim),
-        filemanagerutil.genBookInformationButton(doc_settings_or_file, book_props, close_dialog_callback, item.dim),
-    })
-    table.insert(buttons, {
-        filemanagerutil.genBookCoverButton(file, book_props, close_dialog_callback, item.dim),
-        filemanagerutil.genBookDescriptionButton(file, book_props, close_dialog_callback, item.dim),
     })
 
     if self._manager.file_dialog_added_buttons ~= nil then

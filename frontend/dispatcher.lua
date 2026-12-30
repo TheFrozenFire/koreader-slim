@@ -68,9 +68,6 @@ local settingsList = {
     open_previous_document = {category="none", event="OpenLastDoc", title=_("Open previous document"), general=true},
     history = {category="none", event="ShowHist", title=_("History"), general=true},
     history_search = {category="none", event="SearchHistory", title=_("History search"), general=true},
-    favorites = {category="none", event="ShowColl", title=_("Favorites"), general=true},
-    collections = {category="none", event="ShowCollList", title=_("Collections"), general=true},
-    collections_search = {category="none", event="ShowCollectionsSearchDialog", title=_("Collections search"), general=true},
     book_metadata_archive = {category="none", event="ShowBookMetadataArchive", title=_("Book metadata archive"), general=true},
     ----
     show_menu = {category="none", event="ShowMenu", title=_("Show menu"), general=true},
@@ -196,11 +193,6 @@ local settingsList = {
     ----
     toc = {category="none", event="ShowToc", title=_("Table of contents"), reader=true},
     ----
-    book_status = {category="none", event="ShowBookStatus", title=_("Book status"), reader=true},
-    book_info = {category="none", event="ShowBookInfo", title=_("Book information"), reader=true},
-    book_description = {category="none", event="ShowBookDescription", title=_("Book description"), reader=true},
-    book_cover = {category="none", event="ShowBookCover", title=_("Book cover"), reader=true, separator=true},
-    ----
     translate_page = {category="none", event="TranslateCurrentPage", title=_("Translate current page"), reader=true, separator=true},
     ----
     set_inverse_reading_order = {category="string", event="ToggleReadingOrder", title=_("Invert page turn taps and swipes"), reader=true, condition=Device:isTouchDevice(), args={true, false}, toggle={_("on"), _("off")}},
@@ -209,11 +201,6 @@ local settingsList = {
     toggle_page_change_animation = {category="none", event="TogglePageChangeAnimation", title=_("Toggle page turn animations"), reader=true, condition=Device:canDoSwipeAnimation()},
     toggle_handmade_toc = {category="none", event="ToggleHandmadeToc", title=_("Toggle custom TOC"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
     toggle_handmade_flows = {category="none", event="ToggleHandmadeFlows", title=_("Toggle custom hidden flows"), reader=true, separator=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
-    ----
-    text_selection = {category="none", event="StartHighlightIndicator", title=_("Toggle text selection mode"), reader=true, condition_func=function() return Device:hasKeyboard() end},
-    set_highlight_action = {category="string", event="SetHighlightAction", title=_("Set highlight action"), args_func=ReaderHighlight.getHighlightActions, reader=true},
-    cycle_highlight_action = {category="none", event="CycleHighlightAction", title=_("Cycle highlight action"), reader=true},
-    cycle_highlight_style = {category="none", event="CycleHighlightStyle", title=_("Cycle highlight style"), reader=true, separator=true},
     ----
     set_overlap_style = {category="string", event="SetOverlapStyle", title=_("Set page overlap style"), args_func=ReaderView.getOverlapStyles, reader=true},
     cycle_overlap_style = {category="none", event="CycleOverlapStyle", title=_("Cycle page overlap style"), reader=true, separator=true},
@@ -308,9 +295,6 @@ local dispatcher_menu_order = {
     "open_previous_document",
     "history",
     "history_search",
-    "favorites",
-    "collections",
-    "collections_search",
     "book_metadata_archive",
     ----
     "show_menu",
@@ -437,11 +421,6 @@ local dispatcher_menu_order = {
     ----
     "toc",
     ----
-    "book_status",
-    "book_info",
-    "book_description",
-    "book_cover",
-    ----
     "translate_page",
     ----
     "set_inverse_reading_order",
@@ -450,11 +429,6 @@ local dispatcher_menu_order = {
     "toggle_page_change_animation",
     "toggle_handmade_toc",
     "toggle_handmade_flows",
-    ----
-    "text_selection",
-    "set_highlight_action",
-    "cycle_highlight_action",
-    "cycle_highlight_style",
     ----
     "set_overlap_style",
     "cycle_overlap_style",

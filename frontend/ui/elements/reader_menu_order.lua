@@ -31,7 +31,6 @@ local order = {
         "handmade_settings",
         "----------------------------",
         "page_map",
-        "annotations_settings",
     },
     typeset = {
         "document_settings",
@@ -162,12 +161,6 @@ local order = {
     main = {
         "history",
         "open_previous_document",
-        "----------------------------",
-        "favorites",
-        "collections",
-        "----------------------------",
-        "book_status",
-        "book_info",
         "----------------------------",
         "mass_storage_actions", -- if Device:canToggleMassStorage()
         "----------------------------",
