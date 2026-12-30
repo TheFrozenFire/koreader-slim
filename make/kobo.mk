@@ -4,6 +4,10 @@ KOBO_PACKAGE = koreader-$(DIST)$(KODEDUG_SUFFIX)-$(VERSION).zip
 define UPDATE_PATH_EXCLUDES +=
 $(filter-out tools/kobo%,$(wildcard tools/*))
 fonts/noto/NotoSansCJKsc-Regular.otf
+dropbear
+dbclient
+scp
+sftp-server
 endef
 
 update-prepare: all

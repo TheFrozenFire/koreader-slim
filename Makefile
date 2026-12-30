@@ -141,6 +141,8 @@ ifneq (,$(EMULATE_READER))
 	cp $(COMMON_DIR)/koreader.sh $(INSTALL_DIR)/koreader/
 endif
 	$(SYMLINK) $(INSTALL_FILES) $(INSTALL_DIR)/koreader/
+	# English UI only. A previous install may have left the l10n symlink behind.
+	rm -rf $(INSTALL_DIR)/koreader/l10n
 ifdef ANDROID
 	$(SYMLINK) $(ANDROID_DIR)/*.lua $(INSTALL_DIR)/koreader/
 endif
