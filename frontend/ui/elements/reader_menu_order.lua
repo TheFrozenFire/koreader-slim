@@ -18,7 +18,6 @@ local order = {
         "----------------------------",
         "go_to",
         "skim_to",
-        "autoturn",
         "----------------------------",
         "go_to_previous_location",
         "go_to_next_location",
@@ -45,9 +44,6 @@ local order = {
         "typography",
         "----------------------------",
         "switch_zoom_mode",
-        "----------------------------",
-        "page_overlap",
-        "speed_reading_module_perception_expander",
         "----------------------------",
         "highlight_options",
         "selection_text", -- if Device:hasDPad()

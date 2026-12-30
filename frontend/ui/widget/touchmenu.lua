@@ -596,9 +596,6 @@ function TouchMenu:init()
                 text = datetime.secondsToDateTime(nil, nil, true),
             })
         end,
-        hold_callback = function()
-            UIManager:broadcastEvent(Event:new("ShowBatteryStatistics"))
-        end,
         bordersize = 0,
         show_parent = self.show_parent,
     }

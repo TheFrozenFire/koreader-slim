@@ -264,8 +264,6 @@ Useful when used alongside 'Invert page turn taps and swipes'.]]),
         })
     end
 
-    self.menu_items.page_overlap = dofile("frontend/ui/elements/page_overlap.lua")
-
     -- settings tab
     -- insert common settings
     for id, common_setting in pairs(dofile("frontend/ui/elements/common_settings_menu_table.lua")) do
