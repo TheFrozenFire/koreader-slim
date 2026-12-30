@@ -158,8 +158,6 @@ local order = {
         "----------------------------",
         "patch_management",
     },
-    search = {},
-    search_settings = {},
     filemanager = {},
     main = {
         "history",

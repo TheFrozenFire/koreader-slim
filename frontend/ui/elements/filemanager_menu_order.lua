@@ -8,7 +8,6 @@ local order = {
         "reader",
         "main",
     },
-    filemanager_settings = {},
     setting = {
         -- common settings
         -- those that don't exist will simply be skipped during menu gen

@@ -42,7 +42,6 @@ function FileManagerMenu:getDefaultMenuButtons()
             -- top menu
         },
         -- items in top menu
-        filemanager_settings = { icon = "appbar.filebrowser" },
         setting = { icon = "appbar.settings" },
         tools = { icon = "appbar.tools" },
         search = { icon = "appbar.search" },

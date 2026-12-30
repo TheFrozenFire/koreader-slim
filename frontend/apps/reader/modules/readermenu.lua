@@ -61,7 +61,6 @@ function ReaderMenu:getDefaultMenuButtons()
         typeset = { icon = "appbar.typeset" },
         setting = { icon = "appbar.settings" },
         tools = { icon = "appbar.tools" },
-        search = { icon = "appbar.search" },
         filemanager = {
             icon = "appbar.filebrowser",
             remember = false,
