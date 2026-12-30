@@ -95,13 +95,11 @@ local order = {
     },
     screen = {
         "screensaver",
-        "autodim",
         "----------------------------",
         "screen_rotation",
         "----------------------------",
         "screen_dpi",
         "screen_eink_opt",
-        "autowarmth",
         "color_rendering",
         "----------------------------",
         "screen_timeout",
@@ -127,7 +125,6 @@ local order = {
         "more_tools",
     },
     more_tools = {
-        "synchronize_time",
         "doc_setting_tweak",
         "----------------------------",
         "patch_management",

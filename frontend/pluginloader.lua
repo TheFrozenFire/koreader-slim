@@ -24,18 +24,13 @@ local _ = require("gettext")
 local DEFAULT_PLUGIN_PATH = "plugins"
 
 local BUILTIN_PLUGINS = {
-    ["autodim"] = true,
     ["autosuspend"] = true,
-    ["autowarmth"] = true,
     ["calibre"] = true,
-    ["coverbrowser"] = true,
-    ["coverimage"] = true,
     ["docsettingtweak"] = true,
     ["gestures"] = true,
     ["opds"] = true,
     ["profiles"] = true,
     ["statistics"] = true,
-    ["timesync"] = true,
 }
 
 local DEPRECATION_MESSAGES = {

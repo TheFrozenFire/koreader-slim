@@ -8,6 +8,9 @@ dropbear
 dbclient
 scp
 sftp-server
+libs/libkoreader-djvu.so
+libs/libkoreader-djvu.so.dbg
+data/tessdata
 endef
 
 update-prepare: all
@@ -16,6 +19,8 @@ update-prepare: all
 	# Kobo launching scripts
 	$(SYMLINK) $(KOBO_DIR)/koreader.png $(INSTALL_DIR)/
 	$(SYMLINK) $(KOBO_DIR)/*.sh $(INSTALL_DIR)/koreader/
+	rm -f $(INSTALL_DIR)/koreader/libs/libkoreader-djvu.so $(INSTALL_DIR)/koreader/libs/libkoreader-djvu.so.dbg
+	rm -rf $(INSTALL_DIR)/koreader/data/tessdata
 
 update-zip: update-prepare
 	$(strip $(call mkupdate,--manifest-transform=/^koreader\.png$$/d $(KOBO_PACKAGE))) koreader.png

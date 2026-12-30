@@ -16,9 +16,6 @@ local order = {
         "----------------------------",
         "hide_nonlinear_flows",
         "----------------------------",
-        "book_map", -- if Device:isTouchDevice() or useDPadAsActionKeys()
-        "page_browser", -- if Device:isTouchDevice() or useDPadAsActionKeys()
-        "----------------------------",
         "go_to",
         "skim_to",
         "autoturn",
@@ -55,7 +52,6 @@ local order = {
         "highlight_options",
         "selection_text", -- if Device:hasDPad()
         "panel_zoom_options",
-        "djvu_render_mode",
         "start_content_selection", -- if Device:hasDPad(), put this as last one so it is easy to select with "press" and "up" keys
     },
     setting = {
@@ -133,14 +129,11 @@ local order = {
     },
     screen = {
         "screensaver",
-        "coverimage",
-        "autodim",
         "----------------------------",
         "screen_rotation",
         "----------------------------",
         "screen_dpi",
         "screen_eink_opt",
-        "autowarmth",
         "color_rendering",
         "----------------------------",
         "screen_timeout",
@@ -171,7 +164,6 @@ local order = {
         "more_tools",
     },
     more_tools = {
-        "synchronize_time",
         "doc_setting_tweak",
         "----------------------------",
         "patch_management",

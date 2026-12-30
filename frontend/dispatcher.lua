@@ -202,9 +202,6 @@ local settingsList = {
     clear_location_history = {category="none", event="ClearLocationStack", arg=true, title=_("Clear location history"), reader=true, separator=true},
     ----
     toc = {category="none", event="ShowToc", title=_("Table of contents"), reader=true},
-    book_map = {category="none", event="ShowBookMap", title=_("Book map"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
-    book_map_overview = {category="none", event="ShowBookMap", arg=true, title=_("Book map (overview)"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
-    page_browser = {category="none", event="ShowPageBrowser", title=_("Page browser"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
     ----
     book_status = {category="none", event="ShowBookStatus", title=_("Book status"), reader=true},
     book_info = {category="none", event="ShowBookInfo", title=_("Book information"), reader=true},
@@ -245,7 +242,6 @@ local settingsList = {
 
     -- Fixed layout documents
     toggle_page_flipping = {category="none", event="TogglePageFlipping", title=_("Toggle page flipping"), paging=true},
-    toggle_reflow = {category="none", event="ToggleReflow", title=_("Toggle reflow"), paging=true},
     zoom = {category="string", event="SetZoomMode", title=_("Zoom mode"), args_func=ReaderZooming.getZoomModeActions, paging=true},
     zoom_factor_change = {category="none", event="ZoomFactorChange", title=_("Change zoom factor"), paging=true, separator=true},
     ----
@@ -297,14 +293,11 @@ local settingsList = {
     kopt_font_size = {category="string", paging=true, title=_("Font Size")},
     kopt_font_fine_tune = {category="string", paging=true, title=_("Change font size")},
     kopt_word_spacing = {category="configurable", paging=true},
-    kopt_text_wrap = {category="string", paging=true},
     kopt_contrast = {category="string", paging=true},
     kopt_page_opt = {category="configurable", paging=true},
     kopt_hw_dithering = {category="string", paging=true},
     kopt_sw_dithering = {category="string", paging=true},
     kopt_quality = {category="configurable", paging=true},
-    kopt_doc_language = {category="string", paging=true},
-    kopt_forced_ocr = {category="configurable", paging=true},
     kopt_writing_direction = {category="configurable", paging=true},
     kopt_defect_size = {category="string", paging=true}, -- not shown in the bottom menu
     kopt_nightmode_document = {category="configurable", paging=true},
@@ -457,9 +450,6 @@ local dispatcher_menu_order = {
     "clear_location_history",
     ----
     "toc",
-    "book_map",
-    "book_map_overview",
-    "page_browser",
     ----
     "book_status",
     "book_info",
@@ -527,7 +517,6 @@ local dispatcher_menu_order = {
 
     -- Fixed layout documents
     "toggle_page_flipping",
-    "toggle_reflow",
     "zoom",
     "zoom_factor_change",
     ----
@@ -549,14 +538,11 @@ local dispatcher_menu_order = {
     "kopt_font_size",
     "kopt_font_fine_tune",
     "kopt_word_spacing",
-    "kopt_text_wrap",
     "kopt_contrast",
     "kopt_page_opt",
     "kopt_hw_dithering",
     "kopt_sw_dithering",
     "kopt_quality",
-    "kopt_doc_language",
-    "kopt_forced_ocr",
     "kopt_writing_direction",
     "kopt_defect_size",
     "kopt_nightmode_document",

@@ -15,9 +15,8 @@ StarDict lookup, and the Libra 2 frontlight, warmth, and page buttons.
 Plugins that stay:
 
 - gestures
-- coverbrowser, coverimage
 - statistics, docsettingtweak
-- autosuspend, autodim, autowarmth, timesync
+- autosuspend
 - calibre, opds, profiles
 
 The Kobo package also omits `fonts/noto/NotoSansCJKsc-Regular.otf`.

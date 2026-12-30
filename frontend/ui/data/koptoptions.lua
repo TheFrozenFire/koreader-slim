@@ -472,18 +472,6 @@ The first option ("auto") tries to automatically align reflowed text as it is in
                 name_text_hold_callback = optionsutil.showValues,
                 help_text = _([[In reflow mode, sets the spacing between words.]]),
             },
-            {
-                name = "text_wrap",
-                --- @translators Reflow text.
-                name_text = _("Reflow"),
-                toggle = {C_("Reflow", "off"), C_("Reflow", "on")},
-                values = {0, 1},
-                default_value = G_defaults:readSetting("DKOPTREADER_CONFIG_TEXT_WRAP"),
-                event = "ReflowUpdated",
-                name_text_hold_callback = optionsutil.showValues,
-                help_text = _([[Reflow mode extracts text and images from the original document, possibly discarding some formatting, and reflows it on the screen for easier reading.
-Some of the other settings are only available when reflow mode is enabled.]]),
-            },
         }
     },
     {
@@ -625,31 +613,6 @@ Useful for Internet Archive PDF documents.]]),
     {
         icon = "appbar.settings",
         options = {
-            {
-                name = "doc_language",
-                name_text = _("Document Language"),
-                enabled_func = function()
-                    return #DKOPTREADER_CONFIG_DOC_LANGS_CODE > 0
-                end,
-                toggle = KOPTREADER_CONFIG_DOC_LANGS_TEXT,
-                values = DKOPTREADER_CONFIG_DOC_LANGS_CODE,
-                default_value = G_defaults:readSetting("DKOPTREADER_CONFIG_DOC_DEFAULT_LANG_CODE"),
-                event = "DocLangUpdate",
-                args = DKOPTREADER_CONFIG_DOC_LANGS_CODE,
-                name_text_hold_callback = optionsutil.showValues,
-                help_text = _([[Set the language to be used by the OCR engine.]]),
-            },
-            {
-                name = "forced_ocr",
-                --- @translators If OCR is unclear, please see https://en.wikipedia.org/wiki/Optical_character_recognition
-                name_text = _("Forced OCR"),
-                toggle = {C_("Forced OCR", "off"), C_("Forced OCR", "on")},
-                values = {0, 1},
-                default_value = 0,
-                advanced = true,
-                name_text_hold_callback = optionsutil.showValues,
-                help_text = _([[Force the use of OCR for text selection, even if the document has a text layer.]]),
-            },
             {
                 name = "writing_direction",
                 name_text = _("Writing Direction"),
