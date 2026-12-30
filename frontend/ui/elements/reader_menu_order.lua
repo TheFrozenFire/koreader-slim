@@ -12,9 +12,6 @@ local order = {
     },
     navi = {
         "table_of_contents",
-        "bookmarks",
-        "toggle_bookmark", -- if not Device:isTouchDevice() and not useDPadAsActionKeys()
-        "bookmark_browsing_mode",
         "navi_settings",
         "----------------------------",
         "hide_nonlinear_flows",
@@ -40,7 +37,6 @@ local order = {
         "----------------------------",
         "page_map",
         "annotations_settings",
-        "bookmarks_settings",
     },
     typeset = {
         "document_settings",
@@ -91,7 +87,6 @@ local order = {
     },
     device = {
         "keyboard_layout",
-        "external_keyboard",
         "font_ui_fallbacks",
         "----------------------------",
         "time",
@@ -108,7 +103,6 @@ local order = {
         "ignore_battery_optimizations",
         "mass_storage_settings", -- if Device:canToggleMassStorage()
         "file_ext_assoc",
-        "screenshot",
     },
     navigation = {
         "back_to_exit",
@@ -180,7 +174,6 @@ local order = {
         "synchronize_time",
         "doc_setting_tweak",
         "----------------------------",
-        "plugin_management",
         "patch_management",
     },
     search = {
@@ -192,19 +185,11 @@ local order = {
         "wikipedia_lookup",
         "wikipedia_history",
         "----------------------------",
-        "translate_current_page",
-        "----------------------------",
         "find_book_in_calibre_catalog",
-        "fulltext_search",
-        "fulltext_search_findall_results",
-        "bookmark_search",
     },
     search_settings = {
         "dictionary_settings",
         "wikipedia_settings",
-        "translation_settings",
-        "----------------------------",
-        "fulltext_search_settings",
     },
     filemanager = {},
     main = {
@@ -213,7 +198,6 @@ local order = {
         "----------------------------",
         "favorites",
         "collections",
-        "bookmark_browser",
         "----------------------------",
         "book_status",
         "book_info",

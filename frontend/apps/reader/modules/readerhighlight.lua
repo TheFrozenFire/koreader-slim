@@ -183,36 +183,6 @@ function ReaderHighlight:init()
                 end,
             }
         end,
-        ["07_translate"] = function(this, index)
-            return {
-                text = _("Translate"),
-                callback = function()
-                    this:translate(index)
-                    -- We don't call this:onClose(), so one can still see
-                    -- the highlighted text when moving the translated
-                    -- text window, and also if NetworkMgr:promptWifiOn()
-                    -- is needed, so the user can just tap again on this
-                    -- button and does not need to select the text again.
-                end,
-            }
-        end,
-        -- buttons 08-11 are conditional ones, so the number of buttons can be even or odd
-        -- let the Search button be the last, occasionally narrow or wide, less confusing
-        ["12_search"] = function(this)
-            return {
-                text = _("Search"),
-                callback = function()
-                    this:onHighlightSearch()
-                    -- We don't call this:onClose(), crengine will highlight
-                    -- search matches on the current page, and self:clear()
-                    -- would redraw and remove crengine native highlights
-                end,
-                hold_callback = function()
-                    self.ui.search:onShowFulltextSearchInput(util.cleanupSelectedText(this.selected_text.text))
-                    this:onClose()
-                end,
-            }
-        end,
     }
 
     -- Android devices
@@ -897,13 +867,6 @@ If you wish your highlights to be saved in the document, just move it to a writa
     end
 
     -- main menu Search
-    menu_items.translation_settings = Translator:genSettingsMenu()
-    menu_items.translate_current_page = {
-        text = _("Translate current page"),
-        callback = function()
-            self:onTranslateCurrentPage()
-        end,
-    }
 end
 
 function ReaderHighlight:genPanelZoomMenu()

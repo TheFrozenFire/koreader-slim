@@ -30,7 +30,6 @@ local ReaderDeviceStatus = require("apps/reader/modules/readerdevicestatus")
 local ReaderDictionary = require("apps/reader/modules/readerdictionary")
 local ReaderWikipedia = require("apps/reader/modules/readerwikipedia")
 local ReadHistory = require("readhistory")
-local Screenshoter = require("ui/widget/screenshoter")
 local TitleBar = require("ui/widget/titlebar")
 local UIManager = require("ui/uimanager")
 local ffiUtil = require("ffi/util")
@@ -397,10 +396,6 @@ function FileManager:init()
     self.active_widgets = {}
     self.postInitCallback = {}
 
-    self:registerModule("screenshot", Screenshoter:new{
-        prefix = "FileManager",
-        ui = self,
-    }, true)
     self:registerModule("menu", FileManagerMenu:new{ ui = self })
     self:registerModule("history", FileManagerHistory:new{ ui = self })
     self:registerModule("bookinfo", FileManagerBookInfo:new{ ui = self })

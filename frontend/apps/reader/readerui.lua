@@ -60,7 +60,6 @@ local ReaderUserHyph = require("apps/reader/modules/readeruserhyph")
 local ReaderView = require("apps/reader/modules/readerview")
 local ReaderWikipedia = require("apps/reader/modules/readerwikipedia")
 local ReaderZooming = require("apps/reader/modules/readerzooming")
-local Screenshoter = require("ui/widget/screenshoter")
 local SettingsMigration = require("ui/data/settings_migration")
 local UIManager = require("ui/uimanager")
 local ffiUtil  = require("ffi/util")
@@ -236,13 +235,6 @@ function ReaderUI:init()
         ui = self,
         document = self.document,
     })
-    -- screenshot controller
-    self:registerModule("screenshot", Screenshoter:new{
-        prefix = 'Reader',
-        dialog = self.dialog,
-        view = self.view,
-        ui = self
-    }, true)
     -- device status controller
     self:registerModule("devicestatus", ReaderDeviceStatus:new{
         ui = self,

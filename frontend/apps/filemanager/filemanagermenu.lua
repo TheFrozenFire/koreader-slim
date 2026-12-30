@@ -519,10 +519,6 @@ To:
     }
 
     -- tools tab
-    self.menu_items.plugin_management = {
-        text = _("Plugin management"),
-        sub_item_table = PluginLoader:genPluginManagerSubItem(),
-    }
     self.menu_items.patch_management = dofile("frontend/ui/elements/patch_management.lua")
     self.menu_items.advanced_settings = {
         text = _("Advanced settings"),

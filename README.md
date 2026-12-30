@@ -14,11 +14,11 @@ StarDict lookup, and the Libra 2 frontlight, warmth, and page buttons.
 
 Plugins that stay:
 
-- gestures, hotkeys, externalkeyboard
+- gestures
 - coverbrowser, coverimage
-- statistics, profiles, docsettingtweak
+- statistics, docsettingtweak
 - autosuspend, autodim, autowarmth, timesync
-- calibre, opds
+- calibre, opds, profiles
 
 The Kobo package also omits `fonts/noto/NotoSansCJKsc-Regular.otf`.
 Sideload a font if a book needs CJK.

@@ -309,6 +309,11 @@ function ReaderBookmark:addToMainMenu(menu_items)
             self:onSearchBookmark()
         end,
     }
+    menu_items.bookmarks = nil
+    menu_items.toggle_bookmark = nil
+    menu_items.bookmark_browsing_mode = nil
+    menu_items.bookmarks_settings = nil
+    menu_items.bookmark_search = nil
 end
 
 function ReaderBookmark:genShowInItemsMenuItems(value, separator)
@@ -338,14 +343,6 @@ end
 -- page bookmarks, dogear
 
 function ReaderBookmark:onToggleBookmark()
-    self:toggleBookmark()
-    self.view.dogear:onSetDogearVisibility(not self.view.dogear_visible)
-    -- Refresh the dogear first, because it might inherit ReaderUI refresh hints.
-    UIManager:setDirty(self.view.dialog, function()
-        return "ui",
-        self.view.dogear:getRefreshRegion()
-    end)
-    self.view.footer:maybeUpdateFooter({ "bookmark_count" })
     return true
 end
 
@@ -387,8 +384,7 @@ function ReaderBookmark:toggleBookmark(pageno)
 end
 
 function ReaderBookmark:setDogearVisibility(pn_or_xp)
-    local visible = self:isPageBookmarked(pn_or_xp)
-    self.view.dogear:onSetDogearVisibility(visible)
+    self.view.dogear:onSetDogearVisibility(false)
 end
 
 function ReaderBookmark:isPageBookmarked(pn_or_xp)

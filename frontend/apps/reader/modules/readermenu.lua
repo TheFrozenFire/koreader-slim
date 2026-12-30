@@ -294,10 +294,6 @@ Useful when used alongside 'Invert page turn taps and swipes'.]]),
     end
 
     -- tools tab
-    self.menu_items.plugin_management = {
-        text = _("Plugin management"),
-        sub_item_table = PluginLoader:genPluginManagerSubItem(),
-    }
     self.menu_items.patch_management = dofile("frontend/ui/elements/patch_management.lua")
 
     -- main menu tab

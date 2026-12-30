@@ -49,7 +49,6 @@ local order = {
     },
     device = {
         "keyboard_layout",
-        "external_keyboard",
         "font_ui_fallbacks",
         "----------------------------",
         "time",
@@ -66,7 +65,6 @@ local order = {
         "ignore_battery_optimizations",
         "mass_storage_settings", -- if Device:canToggleMassStorage()
         "file_ext_assoc",
-        "screenshot",
     },
     navigation = {
         "back_to_exit",
@@ -132,7 +130,6 @@ local order = {
         "synchronize_time",
         "doc_setting_tweak",
         "----------------------------",
-        "plugin_management",
         "patch_management",
         "advanced_settings",
         "developer_options",
@@ -163,7 +160,6 @@ local order = {
         "----------------------------",
         "favorites",
         "collections",
-        "bookmark_browser",
         "----------------------------",
         "mass_storage_actions", -- if Device:canToggleMassStorage()
         "----------------------------",

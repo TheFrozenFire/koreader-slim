@@ -875,14 +875,6 @@ function DictQuickLookup:_getButtonPool()
                 end)
             end,
         },
-        translate = {
-            id = "translate",
-            text = _("Translate"),
-            enabled = not self:isDocless(),
-            callback = function()
-                Translator:showTranslation(self.lookupword, true)
-            end,
-        },
         -- Allow selecting a different wikipedia language, or Search in book if dict window
         search = {
             id = "search",
@@ -1890,16 +1882,6 @@ function DictQuickLookup:lookupInputWord(hint)
             -- 'Search with preset' will be inserted here
         },
         {
-            {
-                text = _("Translate"),
-                callback = function()
-                    local text = self.input_dialog:getInputText()
-                    if text ~= "" then
-                        UIManager:close(self.input_dialog)
-                        Translator:showTranslation(text, true)
-                    end
-                end,
-            },
             {
                 text = _("Search Wikipedia"),
                 is_enter_default = self.is_wiki,

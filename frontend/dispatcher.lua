@@ -72,7 +72,6 @@ local settingsList = {
     collections = {category="none", event="ShowCollList", title=_("Collections"), general=true},
     collections_search = {category="none", event="ShowCollectionsSearchDialog", title=_("Collections search"), general=true},
     book_metadata_archive = {category="none", event="ShowBookMetadataArchive", title=_("Book metadata archive"), general=true},
-    bookmark_browser = {category="none", event="ShowBookmarkBrowser", title=_("Bookmark browser"), general=true, separator=true},
     ----
     dictionary_lookup = {category="none", event="ShowDictionaryLookup", title=_("Dictionary lookup"), general=true},
     load_dictionary_preset = {category="string", event="LoadDictionaryPreset", title=_("Load dictionary preset"), args_func=ReaderDictionary.getPresets, general=true},
@@ -84,7 +83,6 @@ local settingsList = {
     open_next_document_in_folder = {category="none", event="OpenNextOrPreviousFileInFolder", title=_("Open next file in last book folder"), general=true},
     open_previous_document_in_folder = {category="none", event="OpenNextOrPreviousFileInFolder", arg=true, title=_("Open previous file in last book folder"), general=true},
     notebook_file = {category="none", event="ShowNotebookFile", title=_("Notebook file"), general=true},
-    screenshot = {category="none", event="Screenshot", title=_("Screenshot"), general=true, separator=true},
     ----
     set_end_of_book_action = {category="string", event="SetEndOfBookAction", title=_("End of document action"), args_func=ReaderStatus.getEndOfBookActions, general=true, separator=true},
     ----
@@ -203,16 +201,10 @@ local settingsList = {
     add_location_to_history = {category="none", event="AddCurrentLocationToStack", arg=true, title=_("Add current location to history"), reader=true},
     clear_location_history = {category="none", event="ClearLocationStack", arg=true, title=_("Clear location history"), reader=true, separator=true},
     ----
-    fulltext_search = {category="none", event="ShowFulltextSearchInput", title=_("Fulltext search"), reader=true},
-    fulltext_search_findall_results = {category="none", event="ShowFindAllResults", title=_("Last fulltext search results"), reader=true},
-    fulltext_search_start_page = {category="none", event="GoToStartPage", title=_("Fulltext search: go back to original page"), reader=true},
     toc = {category="none", event="ShowToc", title=_("Table of contents"), reader=true},
     book_map = {category="none", event="ShowBookMap", title=_("Book map"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
     book_map_overview = {category="none", event="ShowBookMap", arg=true, title=_("Book map (overview)"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
     page_browser = {category="none", event="ShowPageBrowser", title=_("Page browser"), reader=true, condition=Device:isTouchDevice() or (Device:hasDPad() and Device:useDPadAsActionKeys())},
-    bookmarks = {category="none", event="ShowBookmark", title=_("Bookmarks"), reader=true},
-    bookmark_search = {category="none", event="SearchBookmark", title=_("Bookmark search"), reader=true},
-    toggle_bookmark = {category="none", event="ToggleBookmark", title=_("Toggle bookmark"), reader=true, separator=true},
     ----
     book_status = {category="none", event="ShowBookStatus", title=_("Book status"), reader=true},
     book_info = {category="none", event="ShowBookInfo", title=_("Book information"), reader=true},
@@ -253,7 +245,6 @@ local settingsList = {
 
     -- Fixed layout documents
     toggle_page_flipping = {category="none", event="TogglePageFlipping", title=_("Toggle page flipping"), paging=true},
-    toggle_bookmark_flipping = {category="none", event="ToggleBookmarkFlipping", title=_("Toggle bookmark flipping"), paging=true},
     toggle_reflow = {category="none", event="ToggleReflow", title=_("Toggle reflow"), paging=true},
     zoom = {category="string", event="SetZoomMode", title=_("Zoom mode"), args_func=ReaderZooming.getZoomModeActions, paging=true},
     zoom_factor_change = {category="none", event="ZoomFactorChange", title=_("Change zoom factor"), paging=true, separator=true},
@@ -335,7 +326,6 @@ local dispatcher_menu_order = {
     "collections",
     "collections_search",
     "book_metadata_archive",
-    "bookmark_browser",
     ----
     "dictionary_lookup",
     "load_dictionary_preset",
@@ -347,7 +337,6 @@ local dispatcher_menu_order = {
     "open_next_document_in_folder",
     "open_previous_document_in_folder",
     "notebook_file",
-    "screenshot",
     ----
     "set_end_of_book_action",
     ----
@@ -467,16 +456,10 @@ local dispatcher_menu_order = {
     "add_location_to_history",
     "clear_location_history",
     ----
-    "fulltext_search",
-    "fulltext_search_findall_results",
-    "fulltext_search_start_page",
     "toc",
     "book_map",
     "book_map_overview",
     "page_browser",
-    "bookmarks",
-    "bookmark_search",
-    "toggle_bookmark",
     ----
     "book_status",
     "book_info",
@@ -544,7 +527,6 @@ local dispatcher_menu_order = {
 
     -- Fixed layout documents
     "toggle_page_flipping",
-    "toggle_bookmark_flipping",
     "toggle_reflow",
     "zoom",
     "zoom_factor_change",
