@@ -6,7 +6,6 @@ local order = {
         "typeset",
         "setting",
         "tools",
-        "search",
         "filemanager",
         "main",
     },
@@ -45,8 +44,6 @@ local order = {
         "----------------------------",
         "switch_zoom_mode",
         "----------------------------",
-        "highlight_options",
-        "selection_text", -- if Device:hasDPad()
         "panel_zoom_options",
         "start_content_selection", -- if Device:hasDPad(), put this as last one so it is easy to select with "press" and "up" keys
     },
@@ -63,7 +60,6 @@ local order = {
         "navigation",
         "document",
         "----------------------------",
-        "language",
         "device",
         "----------------------------",
         "status_bar",
@@ -153,9 +149,7 @@ local order = {
         "long_press",
     },
     tools = {
-        "calibre",
         "statistics",
-        "profiles",
         "----------------------------",
         "more_tools",
     },
@@ -164,21 +158,8 @@ local order = {
         "----------------------------",
         "patch_management",
     },
-    search = {
-        "search_settings",
-        "----------------------------",
-        "dictionary_lookup",
-        "dictionary_lookup_history",
-        "----------------------------",
-        "wikipedia_lookup",
-        "wikipedia_history",
-        "----------------------------",
-        "find_book_in_calibre_catalog",
-    },
-    search_settings = {
-        "dictionary_settings",
-        "wikipedia_settings",
-    },
+    search = {},
+    search_settings = {},
     filemanager = {},
     main = {
         "history",

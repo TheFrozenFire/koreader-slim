@@ -387,6 +387,10 @@ local highlight_dialog_position = {
 }
 
 function ReaderHighlight:addToMainMenu(menu_items)
+    return
+end
+
+function ReaderHighlight:_addToMainMenu_unused(menu_items)
     -- main menu Typeset
     local star = "   ★"
     local hl_sub_item_table = {}
@@ -1663,6 +1667,10 @@ function ReaderHighlight:onPanelZoom(arg, ges)
 end
 
 function ReaderHighlight:onHold(arg, ges)
+    return false
+end
+
+function ReaderHighlight:_onHold_unused(arg, ges)
     local is_keyselection = ges and ges.from_keyselection or false
     if self._hold_from_keyselection ~= nil and self._hold_from_keyselection ~= is_keyselection then
         -- Ignore mismatched hold events while an active hold session is owned by the other input source.

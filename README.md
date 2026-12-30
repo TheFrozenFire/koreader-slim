@@ -4,23 +4,24 @@ A KOReader fork for the Kobo Libra 2 (N418). Not upstream-compatible.
 The UI is English. Other devices, translations, and plugins that are not
 part of reading on this device are out.
 
-Upstream KOReader remains the source of the engines (crengine, MuPDF, DjVu).
+Upstream KOReader remains the source of the engines (crengine, MuPDF).
 This tree keeps those engines and cuts the surface around them.
 
 ## What ships
 
-Reading, the file manager, highlights, bookmarks, styles, hyphenation,
-StarDict lookup, and the Libra 2 frontlight, warmth, and page buttons.
+Reading, the file manager, and the Libra 2 frontlight, warmth, and page buttons.
+OPDS is how books get onto the device. The book icon returns to the last book.
 
 Plugins that stay:
 
 - gestures
 - statistics, docsettingtweak
 - autosuspend
-- calibre, opds, profiles
+- opds
 
-The Kobo package also omits `fonts/noto/NotoSansCJKsc-Regular.otf`.
-Sideload a font if a book needs CJK.
+The Kobo package omits the CJK, Arabic, Bengali, and Devanagari Noto fonts,
+and ships only the English hyphenation patterns. Sideload a font if a book
+needs another script.
 
 ## Emulator
 

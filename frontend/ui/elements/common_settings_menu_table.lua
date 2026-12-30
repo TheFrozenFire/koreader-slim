@@ -4,7 +4,6 @@ local DocSettings = require("docsettings")
 local Event = require("ui/event")
 local FileManagerBookInfo = require("apps/filemanager/filemanagerbookinfo")
 local InfoMessage = require("ui/widget/infomessage")
-local Language = require("ui/language")
 local NetworkMgr = require("ui/network/manager")
 local PowerD = Device:getPowerDevice()
 local UIManager = require("ui/uimanager")
@@ -791,8 +790,6 @@ for i = 1, #end_actions do
         genGenericMenuEntry(end_actions_texts[i], "end_document_action", end_actions[i], "pop-up",
             end_actions_enabled_funcs[end_actions[i]]))
 end
-
-common_settings.language = Language:getLangMenuTable()
 
 common_settings.device = {
     text = _("Device"),

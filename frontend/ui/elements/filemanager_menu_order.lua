@@ -2,26 +2,13 @@ local Device = require("device")
 
 local order = {
     ["KOMenu:menu_buttons"] = {
-        "filemanager_settings",
         "setting",
         "tools",
         "search",
         "reader",
-        "plus_menu",
         "main",
     },
-    filemanager_settings = {
-        "filemanager_display_mode",
-        "filebrowser_settings",
-        "----------------------------",
-        "show_filter",
-        "sort_by",
-        "reverse_sorting",
-        "sort_ignore_articles",
-        "sort_mixed",
-        "----------------------------",
-        "start_with",
-    },
+    filemanager_settings = {},
     setting = {
         -- common settings
         -- those that don't exist will simply be skipped during menu gen
@@ -35,7 +22,6 @@ local order = {
         "navigation",
         "document",
         "----------------------------",
-        "language",
         "device",
         -- end common settings
     },
@@ -118,9 +104,7 @@ local order = {
         "menu_activate",
     },
     tools = {
-        "calibre",
         "statistics",
-        "profiles",
         "----------------------------",
         "more_tools",
     },
@@ -132,24 +116,9 @@ local order = {
         "developer_options",
     },
     search = {
-        "search_settings",
-        "----------------------------",
-        "dictionary_lookup",
-        "dictionary_lookup_history",
-        "----------------------------",
-        "wikipedia_lookup",
-        "wikipedia_history",
-        "----------------------------",
-        "file_search",
-        "file_search_results",
-        "find_book_in_calibre_catalog",
-        "----------------------------",
         "opds",
     },
-    search_settings = {
-        "dictionary_settings",
-        "wikipedia_settings",
-    },
+    search_settings = {},
     reader = {},
     main = {
         "history",

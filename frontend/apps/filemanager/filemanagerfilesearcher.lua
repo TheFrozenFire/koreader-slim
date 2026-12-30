@@ -40,6 +40,10 @@ end
 -- end
 
 function FileSearcher:addToMainMenu(menu_items)
+    return
+end
+
+function FileSearcher:_addToMainMenu_unused(menu_items)
     menu_items.file_search = {
         -- @translators Search for files by name.
         text = _("File search"),

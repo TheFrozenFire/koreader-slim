@@ -25,11 +25,9 @@ local DEFAULT_PLUGIN_PATH = "plugins"
 
 local BUILTIN_PLUGINS = {
     ["autosuspend"] = true,
-    ["calibre"] = true,
     ["docsettingtweak"] = true,
     ["gestures"] = true,
     ["opds"] = true,
-    ["profiles"] = true,
     ["statistics"] = true,
 }
 

@@ -73,11 +73,6 @@ local settingsList = {
     collections_search = {category="none", event="ShowCollectionsSearchDialog", title=_("Collections search"), general=true},
     book_metadata_archive = {category="none", event="ShowBookMetadataArchive", title=_("Book metadata archive"), general=true},
     ----
-    dictionary_lookup = {category="none", event="ShowDictionaryLookup", title=_("Dictionary lookup"), general=true},
-    load_dictionary_preset = {category="string", event="LoadDictionaryPreset", title=_("Load dictionary preset"), args_func=ReaderDictionary.getPresets, general=true},
-    cycle_dictionary_preset = {category="none", event="CycleDictionaryPresets", title=_("Cycle through dictionary presets"), general=true,},
-    wikipedia_lookup = {category="none", event="ShowWikipediaLookup", title=_("Wikipedia lookup"), general=true, separator=true},
-    ----
     show_menu = {category="none", event="ShowMenu", title=_("Show menu"), general=true},
     menu_search = {category="none", event="MenuSearch", title=_("Menu search"), general=true},
     open_next_document_in_folder = {category="none", event="OpenNextOrPreviousFileInFolder", title=_("Open next file in last book folder"), general=true},
@@ -159,8 +154,6 @@ local settingsList = {
     show_plus_menu = {category="none", event="ShowPlusMenu", title=_("Show plus menu"), filemanager=true},
     toggle_select_mode = {category="none", event="ToggleSelectMode", title=_("Toggle select mode"), filemanager=true},
     refresh_content = {category="none", event="RefreshContent", title=_("Refresh content"), filemanager=true},
-    file_search = {category="none", event="ShowFileSearch", title=_("File search"), filemanager=true},
-    file_search_results = {category="none", event="ShowSearchResults", title=_("Last file search results"), filemanager=true},
     ----
     folder_shortcuts = {category="none", event="ShowFolderShortcutsDialog", title=_("Folder shortcuts"), filemanager=true},
     folder_up = {category="none", event="FolderUp", title=_("Folder up"), filemanager=true},
@@ -320,11 +313,6 @@ local dispatcher_menu_order = {
     "collections_search",
     "book_metadata_archive",
     ----
-    "dictionary_lookup",
-    "load_dictionary_preset",
-    "cycle_dictionary_preset",
-    "wikipedia_lookup",
-    ----
     "show_menu",
     "menu_search",
     "open_next_document_in_folder",
@@ -407,8 +395,6 @@ local dispatcher_menu_order = {
     "show_plus_menu",
     "toggle_select_mode",
     "refresh_content",
-    "file_search",
-    "file_search_results",
     ----
     "folder_shortcuts",
     "folder_up",

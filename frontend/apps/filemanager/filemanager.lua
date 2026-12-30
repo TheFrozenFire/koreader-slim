@@ -147,9 +147,7 @@ function FileManager:setupLayout()
         ui = self,
         -- Tell FileChooser (i.e., Menu) to use our own title bar instead of Menu's default one
         custom_title_bar = self.title_bar,
-        search_callback = function(search_string)
-            self.filesearcher:onShowFileSearch(search_string)
-        end,
+        search_callback = function() end,
     }
     self.file_chooser = file_chooser
     self.focused_file = nil -- use it only once

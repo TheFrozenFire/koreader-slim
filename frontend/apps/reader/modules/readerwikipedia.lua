@@ -89,6 +89,10 @@ function ReaderWikipedia:lookupInput()
 end
 
 function ReaderWikipedia:addToMainMenu(menu_items)
+    return
+end
+
+function ReaderWikipedia:_addToMainMenu_unused(menu_items)
     menu_items.wikipedia_lookup =  {
         text = _("Wikipedia lookup"),
         callback = function() self:onShowWikipediaLookup() end,
