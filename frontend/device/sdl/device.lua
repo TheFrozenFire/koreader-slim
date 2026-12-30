@@ -298,6 +298,12 @@ function Device:init()
                     ReaderUI:doShowReader(dropped_file_path)
                 end
             elseif ev.code == SDL.SDL.SDL_EVENT_WINDOW_RESIZED then
+                if os.getenv("EMULATE_READER_W") then
+                    -- The window manager can tile or shrink the window. The
+                    -- device framebuffer stays at the requested size and SDL
+                    -- letterboxes it. Repaint so the new viewport is filled.
+                    UIManager:setDirty("all", "full")
+                else
                 device_input.device.screen.resize(device_input.device.screen, ev.value.data1, ev.value.data2)
                 self.window.width = ev.value.data1
                 self.window.height = ev.value.data2
@@ -326,6 +332,7 @@ function Device:init()
 
                 -- make sure dialogs are displayed
                 UIManager:setDirty("all", "ui")
+                end
             elseif ev.code == SDL.SDL.SDL_EVENT_WINDOW_MOVED then
                 self.window.left = ev.value.data1
                 self.window.top = ev.value.data2

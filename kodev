@@ -436,8 +436,8 @@ EMULATOR OPTIONS:
     -D X, --screen-dpi=X     set DPI of the emulator screen (default: 160)
     -t, --disable-touch      use this if you want to simulate keyboard only devices
     -s FOO --simulate=FOO    simulate dimension and other specs for the given device:
-                             hidpi, kobo-forma, kobo-aura-one, kobo-clara, kobo-h2o,
-                             kindle-paperwhite, legacy-paperwhite, kindle
+                             hidpi, kobo-libra2, kobo-forma, kobo-aura-one, kobo-clara,
+                             kobo-h2o, kindle-paperwhite, legacy-paperwhite, kindle
     -g X, --gdb=X            run with debugger (default: ddd, cgdb, or gdb)
     --callgrind              run with valgrind's callgrind
     --valgrind[=X]           run with valgrind
@@ -542,6 +542,10 @@ ANDROID TARGET:
                         ;;
                     legacy-paperwhite)
                         screen_width=758 screen_height=1024 screen_dpi=212
+                        ;;
+                    kobo-libra2)
+                        # Kobo Libra 2 (N418): 1264x1680 Carta 1200, 300 ppi.
+                        screen_width=1264 screen_height=1680 screen_dpi=300
                         ;;
                     kobo-forma)
                         screen_width=1440 screen_height=1920 screen_dpi=300
