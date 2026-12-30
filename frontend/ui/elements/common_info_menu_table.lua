@@ -1,4 +1,3 @@
-local BD = require("ui/bidi")
 local ConfirmBox = require("ui/widget/confirmbox")
 local DataStorage = require("datastorage")
 local Device = require("device")
@@ -28,14 +27,6 @@ end
 
 common_info.help = {
     text = _("Help"),
-}
-common_info.quickstart_guide = {
-    text = _("Quickstart guide"),
-    callback = function()
-        local QuickStart = require("ui/quickstart")
-        local ReaderUI = require("apps/reader/readerui")
-        ReaderUI:showReader(QuickStart:getQuickStart())
-    end
 }
 common_info.search_menu = {
     text = _("Menu search"),
@@ -121,16 +112,6 @@ common_info.version = {
     callback = function()
         UIManager:show(InfoMessage:new{
             text = Version:getCurrentRevision(),
-        })
-    end
-}
-common_info.about = {
-    text = _("About"),
-    keep_menu_open = true,
-    callback = function()
-        UIManager:show(InfoMessage:new{
-            text = T(_("KOReader %1\n\nA document viewer for E Ink devices.\n\nLicensed under Affero GPL v3. All dependencies are free software.\n\nhttp://koreader.rocks"), BD.ltr(Version:getCurrentRevision())),
-            icon = "koreader",
         })
     end
 }

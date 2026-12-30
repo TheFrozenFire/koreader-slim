@@ -560,11 +560,9 @@ function ReaderUI:getLastDirFile(to_file_browser)
         self.last_dir_for_file_browser = nil
         return dir
     end
-    local QuickStart = require("ui/quickstart")
     local last_dir
     local last_file = G_reader_settings:readSetting("lastfile")
-    -- ignore quickstart guide as last_file so we can go back to home dir
-    if last_file and last_file ~= QuickStart.quickstart_filename then
+    if last_file then
         last_dir = last_file:match("(.*)/")
     end
     return last_dir, last_file

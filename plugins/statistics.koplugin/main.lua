@@ -373,13 +373,7 @@ Do you want to create an empty database?
     else  -- Migrate stats for books in history from metadata.lua to sqlite database
         self.settings.convert_to_db = true
         if not conn:exec("PRAGMA table_info('book');") then
-            local filename_first_history, quickstart_filename, __
-            if #ReadHistory.hist == 1 then
-                filename_first_history = ReadHistory.hist[1]["text"]
-                local quickstart_path = require("ui/quickstart").quickstart_filename
-                __, quickstart_filename = util.splitFilePathName(quickstart_path)
-            end
-            if #ReadHistory.hist > 1 or (#ReadHistory.hist == 1 and filename_first_history ~= quickstart_filename) then
+            if #ReadHistory.hist > 0 then
                 local info = InfoMessage:new{
                     text = _([[
 New version of statistics plugin detected.

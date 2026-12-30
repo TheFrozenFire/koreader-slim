@@ -210,8 +210,6 @@ local order = {
         "exit_menu",
     },
     help = {
-        "quickstart_guide",
-        "----------------------------",
         "search_menu",
         "----------------------------",
         "report_bug",
@@ -219,7 +217,6 @@ local order = {
         "----------------------------",
         "system_statistics",  -- if enabled (Plugin)
         "version",
-        "about",
     },
     exit_menu = {
         "restart_koreader", -- if Device:canRestart()
